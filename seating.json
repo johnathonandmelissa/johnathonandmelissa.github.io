@@ -229,10 +229,12 @@
         "Lucy Abuaita",
         "Nick Khoury",
         "Mary Khoury",
-        "Mousa Rishmawi",
         "Amanda Rishmawi",
         "Janet Abuaita",
-        "Anwar Abuaita"
+        "Anwar Abuaita",
+        "Mousa Rishmawi",
+        "Mousa 2",
+        "Mousa 3"
       ],
       "x": 5,
       "y": 35,
@@ -260,15 +262,12 @@
       "name": "Table 14",
       "seats": 10,
       "guests": [
-        "Khalil Isaac",
-        "Suha Isaac",
         "Khaled Al-Khouri",
         "Maysaa Al-Khouri",
         "Jeries Odeh",
         "Marlen Odeh",
         "Maha Alqazaha",
-        "Fr. Amin Houli",
-        "Rania Houli"
+        "Fr. Amin Houli"
       ],
       "x": 54,
       "y": 45.5,
